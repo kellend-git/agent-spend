@@ -228,6 +228,13 @@
       "confidence": "low"
     },
     {
+      "id": "gpt-6.3-astra",
+      "tier": "frontier-large",
+      "basis": "withheld",
+      "confidence": "none",
+      "note": "Energy withheld. OpenAI describes this as its flagship model and provides token pricing. Per-token energy is unavailable. https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
+    {
       "id": "gpt-6-astra",
       "tier": "frontier-large",
       "basis": "withheld",
