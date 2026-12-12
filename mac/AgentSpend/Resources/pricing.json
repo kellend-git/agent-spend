@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generated": "2026-10-05",
+  "generated": "2026-12-11",
   "currency": "USD",
   "unit": "per_million_tokens",
   "notes": [
@@ -164,6 +164,20 @@
       "output": 5.0,
       "tier": "frontier-small",
       "confidence": "high"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "provider": "codex",
+      "input": 8.0,
+      "output": 40.0,
+      "tier": "frontier-large",
+      "confidence": "high",
+      "cache": {
+        "read": 0.05,
+        "write5m": 1.25,
+        "write1h": 2.5
+      },
+      "why": "OpenAI Standard short-context rates per million tokens, verified 2026-12-11: $8 input, $40 output, $0.40 cached input. The cache write fields represent the $10 default 30-minute rate and $20 extended 12-hour rate. https://developers.openai.com/api/docs/models/gpt-6.3-astra"
     },
     {
       "id": "gpt-6-astra",
